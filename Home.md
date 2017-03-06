@@ -4,9 +4,9 @@ Fetch list of tornodes every 30 minutes from https://www.dan.me.uk/tornodes
 **Scripted in Python 2.7.11**
 
 ## Required Modules
-w3lib
-requests
-schedule
+* w3lib
+* requests
+* schedule
 
 ## Installation Instructions
 1. Go to your python directory > Scripts
@@ -21,5 +21,3 @@ schedule
 
 **Cheers!**
 Twitter: @inishantgrover
-
-
